@@ -100,4 +100,3 @@ Associations:
 * Niners game uses path or graph algorithms for enemy movement
 * Niners game adjusts speed and currency based on difficulty selection
 
-![image](https://github.com/user-attachments/assets/caa68c43-948d-4270-9e71-ee025d3a8f93)
